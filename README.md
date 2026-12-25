@@ -45,6 +45,13 @@ For guidance and learning, I referred to Andrej Karpathy's:
 
 [The Spelled-Out Intro to Neural Networks and Backpropagation](https://www.youtube.com/watch?v=VMj-3S1tku0)
 
+
+## Visual Understanding
+
+I created this diagram to understand how individual neurons connect to form layers, and how multiple layers combine to form a Multi-Layer Perceptron (MLP).
+
+![Neuron, Layer and MLP](neuron_layer_mlp.jpg)
+
 ## Learning Outcome
 
 This project helped me understand how neural networks learn through forward propagation, loss calculation, backpropagation, and gradient descent.
