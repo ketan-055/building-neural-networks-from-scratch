@@ -1,12 +1,6 @@
 # The Spelled-Out Intro to Neural Networks and Backpropagation – Building Micrograd
 
-**Instructor:** Andrej Karpathy
 
-**Main objective:** Understand how neural networks learn by building a tiny automatic differentiation engine called Micrograd, and then use it to construct and train a neural network.
-
-These notes cover the concepts, mathematics, code, examples, and implementation details discussed in the video.
-
----
 
 # 1. Introduction to Micrograd
 
